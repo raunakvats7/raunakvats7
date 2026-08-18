@@ -1,91 +1,126 @@
 <div align="center">
 
-# Hi 👋, I'm Raunak Vats
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:8a2be2,100:ff00c8&height=200&section=header&text=Raunak%20Vats&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20AI%20%26%20ML%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
-### Data Analyst | AI & ML Enthusiast | Full Stack Developer
+<img src="https://readme-typing-svg.demolab.com/?lines=Data+Analyst+%F0%9F%93%8A;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Data+Into+Decisions+%F0%9F%93%88&font=Fira%20Code&center=true&width=600&height=45&color=00c6ff&vCenter=true&size=22&pause=1000" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Data+Analyst+%F0%9F%93%8A;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Data+Into+Decisions+%F0%9F%93%88&font=Fira%20Code&center=true&width=550&height=45&color=8A2BE2&vCenter=true&size=22" alt="Typing SVG" />
+[![Profile Views](https://komarev.com/ghpvc/?username=raunakvats7&color=8a2be2&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/raunakvats7)
+[![GitHub Followers](https://img.shields.io/github/followers/raunakvats7?label=FOLLOWERS&style=for-the-badge&color=00c6ff&labelColor=0d1117)](https://github.com/raunakvats7?tab=followers)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=raunakvats7&color=8a2be2&style=flat)](https://github.com/raunakvats7)
-[![GitHub Followers](https://img.shields.io/github/followers/raunakvats7?label=Followers&style=flat&color=00bfff)](https://github.com/raunakvats7?tab=followers)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,50:8a2be2,100:39ff14&height=3&width=1000" width="100%"/>
 
 </div>
 
----
+## 🚀 &nbsp;About Me
 
-## 🚀 About Me
+<img align="right" width="35%" src="https://raw.githubusercontent.com/ovi-me/ovi-me/output/snake.svg" />
 
-- 🎓 B.Tech in Computer Science and Engineering (AI & DS) at Poornima University
-- 💻 Focused on data analytics, applied AI/ML, and full-stack development
-- 📊 Comfortable turning raw data into insight with Python, SQL, and Power BI
-- 🤖 Exploring machine learning models and their real-world applications
-- 🚀 Actively building projects across data, AI, and web development
+- 🎓&nbsp; B.Tech in Computer Science and Engineering **(AI & DS)** at Poornima University
+- 💻&nbsp; Focused on **data analytics**, applied **AI/ML**, and **full-stack development**
+- 📊&nbsp; Comfortable turning raw data into insight with **Python**, **SQL**, and **Power BI**
+- 🤖&nbsp; Exploring **machine learning** models and their real-world applications
+- 🚀&nbsp; Actively building projects across data, AI, and web development
 
----
+<br clear="both"/>
 
-## 🔭 What I'm Currently Working On
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:39ff14,50:00c6ff,100:8a2be2&height=3&width=1000" width="100%"/>
 
-- 📌 Done some project on data science
-- 📚 Strengthening machine learning fundamentals
-- 🌐 Rounding out full-stack development skills
-- 🎯 Preparing for Tech exams
+## 🔭 &nbsp;What I'm Currently Working On
 
----
+- 📌&nbsp; `[Add your current project(s) here]`
+- 📚&nbsp; Strengthening machine learning fundamentals
+- 🌐&nbsp; Rounding out full-stack development skills
+- 🎯&nbsp; Preparing for `[your target role/internship]`
 
-## 🛠️ Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8a2be2,50:ff00c8,100:00c6ff&height=3&width=1000" width="100%"/>
 
-### 💻 Programming Languages
+## 🛠️ &nbsp;Tech Stack
+
+<div align="center">
+
+**💻 Programming Languages**
+<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 📊 Data Analytics & Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+**📊 Data Analytics & Visualization**
+<br/>
+![Pandas](https://img.shields.io/badge/Pandas-8A2BE2?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-00c6ff?style=for-the-badge&logo=numpy&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### 🤖 AI & Machine Learning
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-8A2BE2?style=for-the-badge&logo=scikitlearn&logoColor=white)
+**🤖 AI & Machine Learning**
+<br/>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF00C8?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-39ff14?style=for-the-badge&logo=scikitlearn&logoColor=black)
 
-### 🌐 Web Development
-i have done projects on web dev (HTML,CSS,JAVASCRIPT etc,)
+**🌐 Web Development**
+<br/>
+`[Add your web dev stack here — e.g. HTML, CSS, React, Node.js]`
 
-### ⚙️ Tools & Platforms
+**⚙️ Tools & Platforms**
+<br/>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-8a2be2?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
----
+</div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,50:8a2be2,100:ff00c8&height=3&width=1000" width="100%"/>
 
----
+## 🚀 &nbsp;Featured Projects
 
-## 📊 GitHub Statistics
+> ⚠️ No public repositories were found on your GitHub yet — replace the blocks below with your real projects.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=raunakvats7&show_icons=true&theme=radical&hide_border=true&title_color=8a2be2&icon_color=00bfff&text_color=ffffff&bg_color=0d1117" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=raunakvats7&theme=radical&hide_border=true&background=0d1117&ring=8a2be2&fire=00bfff&currStreakLabel=00bfff" alt="GitHub Streak" width="48%" />
+### 📌 `[Project Name]`
+`[One-line description of what the project does]`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raunakvats7&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=8a2be2&text_color=ffffff" alt="Top Languages" width="45%" />
+**Tech Stack:** ![](https://img.shields.io/badge/-Tech-00c6ff?style=flat-square) ![](https://img.shields.io/badge/-Tech-8a2be2?style=flat-square) ![](https://img.shields.io/badge/-Tech-39ff14?style=flat-square)
 
-</div>
+🔗 **Repository:** `[YOUR_PROJECT_LINK]`
 
 ---
 
-## 📈 Contribution Activity
+### 📌 `[Project Name]`
+`[One-line description]`
+
+**Tech Stack:** ![](https://img.shields.io/badge/-Tech-00c6ff?style=flat-square) ![](https://img.shields.io/badge/-Tech-8a2be2?style=flat-square) ![](https://img.shields.io/badge/-Tech-39ff14?style=flat-square)
+
+🔗 **Repository:** `[YOUR_PROJECT_LINK]`
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00c8,50:00c6ff,100:39ff14&height=3&width=1000" width="100%"/>
+
+## 📊 &nbsp;GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raunakvats7&theme=react-dark&hide_border=true&bg_color=0d1117&color=00bfff&line=8a2be2&point=ffffff" alt="Contribution Graph" width="90%" />
+<img src="https://github-readme-stats.vercel.app/api?username=raunakvats7&show_icons=true&theme=radical&hide_border=true&title_color=00c6ff&icon_color=ff00c8&text_color=ffffff&bg_color=0d1117" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=raunakvats7&theme=radical&hide_border=true&background=0d1117&ring=8a2be2&fire=00c6ff&currStreakLabel=39ff14" alt="GitHub Streak" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raunakvats7&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00c8&text_color=ffffff" alt="Top Languages" width="45%" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:39ff14,50:00c6ff,100:8a2be2&height=3&width=1000" width="100%"/>
 
-## 🤝 Connect With Me
+## 📈 &nbsp;Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raunakvats7&theme=react-dark&hide_border=true&bg_color=0d1117&color=00c6ff&line=8a2be2&point=ffffff&area_color=ff00c8&area=true" alt="Contribution Graph" width="90%" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8a2be2,50:ff00c8,100:00c6ff&height=3&width=1000" width="100%"/>
+
+## 🤝 &nbsp;Connect With Me
 
 <div align="center">
 
@@ -96,31 +131,29 @@ i have done projects on web dev (HTML,CSS,JAVASCRIPT etc,)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,50:39ff14,100:8a2be2&height=3&width=1000" width="100%"/>
 
-## 🎯 Goals
+## 🎯 &nbsp;Goals
 
 > Customize with your actual goals — placeholders below.
 
-- 🚀 Build 3–5 strong portfolio projects
-- 📊 e.g. Strengthen data analytics & Power BI skills
-- 🤖 e.g. Go deeper into machine learning
-- 💼 e.g. Land a data analyst / ML internship
+- 🚀&nbsp; `[e.g. Build 3–5 strong portfolio projects]`
+- 📊&nbsp; `[e.g. Strengthen data analytics & Power BI skills]`
+- 🤖&nbsp; `[e.g. Go deeper into machine learning]`
+- 💼&nbsp; `[e.g. Land a data analyst / ML internship]`
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00c8,50:8a2be2,100:00c6ff&height=3&width=1000" width="100%"/>
 
-## 🤝 Open to Collaboration
+## 🤝 &nbsp;Open to Collaboration
 
 > I'm always interested in collaborating on meaningful projects, learning from other developers, and exploring opportunities in data, AI, and software development.
 
----
-
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a2be2,50:00c6ff,100:39ff14&height=120&section=footer"/>
+
 ⭐ **Thanks for visiting my profile!**
-
 💬 *Feel free to connect, collaborate, or discuss interesting projects.*
-
 🚀 **Let's build something amazing together!**
 
 </div>
