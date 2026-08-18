@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:8a2be2,100:ff00c8&height=200&section=header&text=Raunak%20Vats&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20AI%20%26%20ML%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
+<img src="C:\Users\rauna\Downloads\748118fe2b99.png"/>
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Data+Analyst+%F0%9F%93%8A;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Data+Into+Decisions+%F0%9F%93%88&font=Fira%20Code&center=true&width=600&height=45&color=00c6ff&vCenter=true&size=22&pause=1000" alt="Typing SVG" />
 
